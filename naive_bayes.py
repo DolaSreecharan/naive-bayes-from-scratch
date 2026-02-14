@@ -138,10 +138,10 @@ for n,j in enumerate(all_mails):
 
     #exp is undoing what - log did,so we convert back to probability space
     #probability
-    #→ -log → loss space
+    #→ -log -> loss space
     #→ sum losses
-    #→ exp(−loss) → probability space
-    #→ normalize → final probabilities
+    #→ exp(−loss) -> probability space
+    #→ normalize -> final probabilities
 
     total = math.exp(-spam_loss_score) + math.exp(-not_spam_loss_score)
     spam_prob_each_samp = math.exp(-spam_loss_score) / total
