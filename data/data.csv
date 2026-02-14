@@ -1,0 +1,13 @@
+id,email_text,label
+1,free money now,spam
+2,win cash prize,spam
+3,limited time offer,spam
+4,claim your free reward,spam
+5,earn money fast,spam
+6,meeting schedule tomorrow,not-spam
+7,project update attached,not-spam
+8,team meeting agenda,not-spam
+9,please review the document,not-spam
+10,lunch meeting tomorrow,not-spam
+11,free project resources,not-spam
+12,win approval from manager,not-spam
