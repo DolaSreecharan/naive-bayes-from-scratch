@@ -62,17 +62,13 @@ Two separate models are built:
 Each model counts **only the words appearing in its own class**.
 
 Unseen words initially have count:
-$$
-\text{count}(w) = 0
-$$
+$\text{count}(w) = 0$
 ---
 
 ### 3️⃣ Smoothing (Zero-Probability Fix)
 
 To avoid zero probabilities:
-$$
-\text{count}(w) \leftarrow \text{count}(w) + 1
-$$
+$$\text{count}(w) \leftarrow \text{count}(w) + 1$$
 
 This ensures:
 
@@ -84,9 +80,7 @@ This ensures:
 ### 4️⃣ Likelihood Estimation
 
 For each word ( w ) and class ( c ):
-$$
-P(w \mid c) = \frac{\text{count}(w, c)}{\sum_{w' \in V} \text{count}(w', c)}
-$$
+$$P(w \mid c) = \frac{\text{count}(w, c)}{\sum_{w' \in V} \text{count}(w', c)}$$
 
 where ( V ) is the vocabulary.
 
@@ -138,12 +132,7 @@ Lower loss ⇒ stronger evidence for the class.
 
 Class confidence is obtained by normalizing:
 
-$$
-P(c \mid \text{email})
-=
-\frac{e^{-\mathcal{L}(c)}}
-{\sum_{c^\prime} e^{-\mathcal{L}(c^\prime)}}
-$$
+$$P(c \mid \text{email})=\frac{e^{-\mathcal{L}(c)}}{\sum_{c^\prime} e^{-\mathcal{L}(c^\prime)}}$$
 
 
 This produces:
@@ -163,9 +152,7 @@ A model can be accurate but:
 * **underconfident**
 
 Calibration checks whether:
-$$
-\text{Predicted Probability} \approx \text{Empirical Accuracy}
-$$
+$$\text{Predicted Probability} \approx \text{Empirical Accuracy}$$
 
 ---
 
@@ -187,14 +174,10 @@ For each bin:
 ### Interpretation
 
 * **Underconfident**:
-  $$
-  \text{Accuracy} > \text{Average Predicted Probability}
-  $$
+  $$\text{Accuracy} > \text{Average Predicted Probability}$$
 
 * **Overconfident**:
-  $$
-  \text{Accuracy} < \text{Average Predicted Probability}
-  $$
+  $$\text{Accuracy} < \text{Average Predicted Probability}$$
 
 Empty bins are ignored.
 
